@@ -27,7 +27,7 @@ You can do the same through locating the file in SD Maids [Explorer](https://git
 #### Simple
 The simple exclusions is the type you get when you create a new exclusion. It matches if the input text contains the exclusion text.
 Example: A simple exclusion with the text `/Cake/` would match `/tasty/Cake/Strawberry`.
-Matching is case-sensitive.
+Matching case-sensitivity depends on the storage location.
 
 #### Regex
 A regex exclusion allows you to exclude items based on a [regular expression](https://en.wikipedia.org/wiki/Regular_expression). It matches if the regular expression matches the input text.
